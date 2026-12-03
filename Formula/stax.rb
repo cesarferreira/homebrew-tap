@@ -1,26 +1,26 @@
 class Stax < Formula
   desc "Fast stacked Git branches and PRs"
   homepage "https://github.com/cesarferreira/stax"
-  version "0.122.0"
+  version "0.123.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/cesarferreira/stax/releases/download/v0.122.0/stax-aarch64-apple-darwin.tar.gz"
-      sha256 "0f71f0477ef8f7018b07d828fb4c320994e4044da405e0087e7da4f689a25460"
+      url "https://github.com/cesarferreira/stax/releases/download/v0.123.1/stax-aarch64-apple-darwin.tar.gz"
+      sha256 "9fb1d7946d86fab1e3ee7d3e004fbf76c71eef5bd9f55eee20d23f431dbf621b"
     else
-      url "https://github.com/cesarferreira/stax/releases/download/v0.122.0/stax-x86_64-apple-darwin.tar.gz"
-      sha256 "a0af9ab283ad1d79e45ca7c4a527367dd5ae80848e8cc628c64245e4b7348097"
+      url "https://github.com/cesarferreira/stax/releases/download/v0.123.1/stax-x86_64-apple-darwin.tar.gz"
+      sha256 "a523e2e043d86002d24baa9e832944623cd3dc3367aeb83e26c8106874d57965"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/cesarferreira/stax/releases/download/v0.122.0/stax-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "c0a1335baac0aa59564979c3ac1b0a30653d9bcceb1b9f73b386d6fb7976cef5"
+      url "https://github.com/cesarferreira/stax/releases/download/v0.123.1/stax-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "3ecdd7f7b198142c942e2170dd5e4236782ccb2887dfa2b369ba2b95c59080c9"
     else
-      url "https://github.com/cesarferreira/stax/releases/download/v0.122.0/stax-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "2d8e75abc3469435d8a473f3344bd74543f513964ab380257385c72bb608f816"
+      url "https://github.com/cesarferreira/stax/releases/download/v0.123.1/stax-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "790373d7a0d54825c86dfc5cf361e62d0c6925fd8583f196171558e56110bdd4"
     end
   end
 
