@@ -5,11 +5,11 @@ class Kiwi < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/cesarferreira/kiwi/releases/download/v0.5.0/kiwi-aarch64-apple-darwin.tar.gz"
-      sha256 "3f7c0411b4398f067000dfe5a388883516929f7f4631add7c47a3f9ff2804f67"
+      url "https://github.com/cesarferreira/kiwi/releases/download/v0.6.0/kiwi-aarch64-apple-darwin.tar.gz"
+      sha256 "0a29ef9f95c44f7eea3e18c913b5eb5211b0d7e8a34ac3646304e273503247fc"
     else
-      url "https://github.com/cesarferreira/kiwi/releases/download/v0.5.0/kiwi-x86_64-apple-darwin.tar.gz"
-      sha256 "55a0bf2fcdd146c071c64408df52f4e17551f6e5ffca64a61b33946583a0dac0"
+      url "https://github.com/cesarferreira/kiwi/releases/download/v0.6.0/kiwi-x86_64-apple-darwin.tar.gz"
+      sha256 "456257fbbd7ac48796151b2bdfbb311cd775dab86692622d8bd99597072ad582"
     end
   end
 
